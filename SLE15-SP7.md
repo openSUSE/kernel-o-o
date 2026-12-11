@@ -5,7 +5,6 @@ redirect_from: /branches/SLE15-SP7/
 # SLE15-SP7
 The persons in charge of this branch are:
 Takashi Iwai <[tiwai@suse.com](mailto:tiwai@suse.com?subject=SLE15-SP7%20branch)>
-Tony Jones <[tonyj@suse.com](mailto:tonyj@suse.com?subject=SLE15-SP7%20branch)>
 Juergen Gross <[jgross@suse.com](mailto:jgross@suse.com?subject=SLE15-SP7%20branch)>
 Brahmajit Das <[brahmajit.das@suse.com](mailto:brahmajit.das@suse.com?subject=SLE15-SP7%20branch)>
 
